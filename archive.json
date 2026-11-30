@@ -249375,5 +249375,209 @@
       "at": "2026-11-29T23:45:37.940Z"
     },
     "settledObservedAt": "2026-11-30T00:45:36.581Z"
+  },
+  {
+    "outcomeId": 52653,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:xyz:ANT|priceDescription:the Hyperliquid xyz:ANT perp trade, 1-minute candle|seconds:180|threshold:93.35|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.58909,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52652,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:the Hyperliquid BTC perp 15-minute candle close reference|seconds:1|threshold:60050|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.545,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52659,
+    "displayName": "template:binaryPriceExternal",
+    "questionId": null,
+    "resolutionText": "feed:https://data.chain.link/streams/btc-usd-twap-60s-streams|instrument:BTC/USD|priceDescription:BTC/USD (fixed early target)|seconds:60|shortName:BTC|threshold:59991.71|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.55092,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52612,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:xyz:ANT|priceDescription:the Hyperliquid xyz:ANT perp trade, 1-minute candle|seconds:300|threshold:93.25|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.762455,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 45935,
+    "displayName": "template:sportsContestWinner",
+    "questionId": null,
+    "resolutionText": "competition:NFL|contestType:Match|countedPlay:the full game including overtime|officialSource:National Football League (NFL)|participantA:San Francisco 49ers|participantB:Seattle Seahawks|resolutionDeadline:20270228-2125|scheduledStart:20261129-2125|season:2026/27|shortNameA:SF|shortNameB:SEA|sport:Football|stage:Regular Season",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.99005,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 45937,
+    "displayName": "template:sportsContestWinner",
+    "questionId": null,
+    "resolutionText": "competition:NFL|contestType:Match|countedPlay:the full game including overtime|officialSource:National Football League (NFL)|participantA:Los Angeles Chargers|participantB:New England Patriots|resolutionDeadline:20270228-2105|scheduledStart:20261129-2105|season:2026/27|shortNameA:LAC|shortNameB:NE|sport:Football|stage:Regular Season",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.002595,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 45932,
+    "displayName": "template:sportsContestWinner",
+    "questionId": null,
+    "resolutionText": "competition:NFL|contestType:Match|countedPlay:the full game including overtime|officialSource:National Football League (NFL)|participantA:Arizona Cardinals|participantB:Washington Commanders|resolutionDeadline:20270228-2125|scheduledStart:20261129-2125|season:2026/27|shortNameA:ARI|shortNameB:WAS|sport:Football|stage:Regular Season",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.001605,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52657,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:ETH|priceDescription:ETH-USDC perp mark|seconds:60|threshold:1659.2|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.477,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 47096,
+    "displayName": "template:sportsContestWinner",
+    "questionId": null,
+    "resolutionText": "competition:NBA|contestType:Match|countedPlay:the full game including overtime|officialSource:nba.com|participantA:Utah Jazz|participantB:Phoenix Suns|resolutionDeadline:20270228-2200|scheduledStart:20261129-2200|season:2026/27|shortNameA:UTA|shortNameB:PHX|sport:Basketball|stage:Regular Season",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.99501,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52651,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:ETH|priceDescription:the Hyperliquid ETH perp trade, 1-minute candle|seconds:180|threshold:1660|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.458535,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52655,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:the Hyperliquid BTC perp 5-minute candle close reference|seconds:1|threshold:60040|time:20261130-0050",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.619325,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52656,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:HYPE|priceDescription:HYPE-USDC perp mark|seconds:60|threshold:65.765|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.4865,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52613,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:xyz:CL|priceDescription:the Hyperliquid xyz:CL perp 1-hour candle close reference|seconds:1|threshold:83|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.461325,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52611,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:the Hyperliquid BTC perp 1-hour candle close reference|seconds:1|threshold:60000|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.65827,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52658,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:BTC-USDC perp mark|seconds:60|threshold:60047|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.537495,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52626,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:the Hyperliquid BTC perp trade|seconds:90|threshold:59957|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.500475,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
+  },
+  {
+    "outcomeId": 52654,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:xyz:CL|priceDescription:the Hyperliquid xyz:CL perp 15-minute candle close reference|seconds:1|threshold:83|time:20261130-0100",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.461325,
+      "at": "2026-11-30T00:45:36.581Z"
+    },
+    "settledObservedAt": "2026-11-30T01:45:35.967Z"
   }
 ]
