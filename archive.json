@@ -257033,5 +257033,173 @@
       "at": "2026-12-01T12:31:08.177Z"
     },
     "settledObservedAt": "2026-12-01T13:31:10.702Z"
+  },
+  {
+    "outcomeId": 54534,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:xyz:ANT|priceDescription:the Hyperliquid xyz:ANT perp trade, 1-minute candle|seconds:300|threshold:105.5|time:20261201-1400",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.04414,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 53912,
+    "displayName": "template:priceTouch",
+    "questionId": null,
+    "resolutionText": "perp:xyz:CL|priceDescription:xyz:CL-USDC perp mark|seconds:3|target:85|time:20270101-0000",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.973985,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54566,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:ETH|priceDescription:ETH-USDC perp mark|seconds:60|threshold:1709.8|time:20261201-1345",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.478045,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54565,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:HYPE|priceDescription:HYPE-USDC perp mark|seconds:60|threshold:69.665|time:20261201-1345",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.445005,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54562,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:xyz:CL|priceDescription:the Hyperliquid xyz:CL perp 15-minute candle close reference|seconds:1|threshold:84.5|time:20261201-1345",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.666175,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54533,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:the Hyperliquid BTC perp 1-hour candle close reference|seconds:1|threshold:61300|time:20261201-1400",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.04,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54535,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:xyz:CL|priceDescription:the Hyperliquid xyz:CL perp 1-hour candle close reference|seconds:1|threshold:84|time:20261201-1400",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.5,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54561,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:xyz:ANT|priceDescription:the Hyperliquid xyz:ANT perp trade, 1-minute candle|seconds:180|threshold:103.9|time:20261201-1345",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.699265,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54559,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:ETH|priceDescription:the Hyperliquid ETH perp trade, 1-minute candle|seconds:180|threshold:1709|time:20261201-1345",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.495565,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54560,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:the Hyperliquid BTC perp 15-minute candle close reference|seconds:1|threshold:60900|time:20261201-1345",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.51,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54563,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:the Hyperliquid BTC perp 5-minute candle close reference|seconds:1|threshold:60920|time:20261201-1335",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.45,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54564,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:BTC-USDC perp mark|seconds:60|threshold:60915|time:20261201-1345",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.479025,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54567,
+    "displayName": "template:binaryPriceExternal",
+    "questionId": null,
+    "resolutionText": "feed:https://data.chain.link/streams/btc-usd-twap-60s-streams|instrument:BTC/USD|priceDescription:BTC/USD (fixed early target)|seconds:60|shortName:BTC|threshold:60870.62|time:20261201-1345",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.47064,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
+  },
+  {
+    "outcomeId": 54545,
+    "displayName": "template:binaryPrice",
+    "questionId": null,
+    "resolutionText": "perp:BTC|priceDescription:the Hyperliquid BTC perp trade|seconds:90|threshold:61178|time:20261201-1400",
+    "resolutionSource": "validators",
+    "lastPrice": {
+      "yes": 0.50097,
+      "at": "2026-12-01T13:31:10.702Z"
+    },
+    "settledObservedAt": "2026-12-01T14:31:09.690Z"
   }
 ]
